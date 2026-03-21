@@ -1,6 +1,6 @@
 # Copilot Instructions (TechFlow Solutions)
 
-_Last init refresh: 2026-03-07_
+_Last init refresh: 2026-03-20_
 
 ## 1) Project Scope
 
@@ -142,3 +142,18 @@ Prioritize, in this order:
 - Do not hardcode secrets.
 - Do not log PII to telemetry.
 - Keep CSP/header updates aligned with deployment configs.
+
+## 12) Local Copilot Assets
+
+This repository includes project-local Copilot assets to support testing work:
+
+- Topic instructions live under `.github/instructions/`.
+- Reusable skills live under `skills/`.
+- Prefer the local Jest/testing assets in this repo before adding new testing conventions.
+
+For automated tests in this project:
+
+- Use Jest with React Testing Library.
+- Keep tests in `src/**/__tests__/` with `*.test.ts` or `*.test.tsx` names.
+- Mock browser APIs and external integrations at the module boundary.
+- Prefer assertions on user-visible behavior or stable decoded WhatsApp message content instead of implementation details.
