@@ -1,7 +1,7 @@
 {
   "name": "techflow-solutions",
   "version": "1.0.0",
-  "description": "TechFlow Solutions - React frontend web application for software development services",
+  "description": "Soluções Digitais - React frontend web application for software development services",
   "private": true,
   "type": "module",
   "scripts": {
@@ -94,7 +94,7 @@
     "express",
     "whatsapp-integration"
   ],
-  "author": "TechFlow Solutions",
+  "author": "Soluções Digitais",
   "license": "ISC",
   "repository": {
     "type": "git",

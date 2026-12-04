@@ -17,7 +17,7 @@ export const Logo = ({ size = 'md' }: LogoProps) => {
     <Box>
       <Image
         src="/logos/logo.png"
-        alt="TechFlow Solutions"
+        alt="Soluções Digitais"
         h={height}
         objectFit="contain"
       />

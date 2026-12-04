@@ -162,7 +162,7 @@ export default function Header() {
               transform: 'scale(1.05)',
               transition: 'transform 0.2s ease-in-out',
             }}
-            aria-label="TechFlow Solutions - Página inicial"
+            aria-label="Soluções Digitais - Página inicial"
           >
             <Logo size="lg" />
           </Box>
@@ -252,7 +252,7 @@ export default function Header() {
               {/* Contact Info */}
               <Box pt={8} fontSize="sm" color="gray.500">
                 <Box mb={2}>📧 contato@techflowsolutions.com</Box>
-                <Box>📱 (11) 9 9999-9999</Box>
+                <Box>📱 (54) 99710-9051</Box>
               </Box>
             </VStack>
           </DrawerBody>

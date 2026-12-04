@@ -1,4 +1,5 @@
 import { Helmet } from 'react-helmet-async';
+import { GOOGLE_MAPS_URL } from '@/lib/location';
 
 interface SEOHeadProps {
   title?: string;
@@ -12,7 +13,7 @@ interface SEOHeadProps {
 }
 
 const DEFAULT_SEO = {
-  title: 'TechFlow Solutions - Desenvolvimento de Software',
+  title: 'Soluções Digitais - Desenvolvimento de Software',
   description: 'Transformamos ideias em soluções tecnológicas inovadoras. Desenvolvimento de software, aplicações web e mobile de alta qualidade.',
   keywords: 'desenvolvimento software, aplicações web, mobile, soluções tecnológicas, programação, React, Node.js',
   image: 'https://www.srluissimon.com/og-image.jpg',
@@ -30,7 +31,7 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
   noIndex = false,
   schema
 }) => {
-  const seoTitle = title ? `${title} | TechFlow Solutions` : DEFAULT_SEO.title;
+  const seoTitle = title ? `${title} | Soluções Digitais` : DEFAULT_SEO.title;
   const seoDescription = description || DEFAULT_SEO.description;
   const seoKeywords = keywords || DEFAULT_SEO.keywords;
   const seoImage = image || DEFAULT_SEO.image;
@@ -54,7 +55,7 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
       <meta property="og:image" content={seoImage} />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
-      <meta property="og:site_name" content="TechFlow Solutions" />
+      <meta property="og:site_name" content="Soluções Digitais" />
       <meta property="og:locale" content="pt_BR" />
 
       {/* Twitter Card */}
@@ -82,7 +83,7 @@ export const SCHEMA_TEMPLATES = {
   homepage: {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": "TechFlow Solutions",
+    "name": "Soluções Digitais",
     "url": "https://www.srluissimon.com",
     "logo": "https://www.srluissimon.com/logos/logo.png",
     "description": "Empresa especializada em desenvolvimento de software e soluções tecnológicas",
@@ -96,11 +97,18 @@ export const SCHEMA_TEMPLATES = {
     "address": {
       "@type": "PostalAddress",
       "addressCountry": "BR",
+      "addressRegion": "PR",
       "addressLocality": "Foz do Iguaçu"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -25.5125266,
+      "longitude": -54.5386199
     },
     "sameAs": [
       "https://www.linkedin.com/in/luis-eduardo-simon/",
-      "https://www.instagram.com/sr.luissimon/"
+      "https://www.instagram.com/sr.luissimon/",
+      GOOGLE_MAPS_URL
     ]
   },
 
@@ -110,7 +118,7 @@ export const SCHEMA_TEMPLATES = {
     "serviceType": "Desenvolvimento de Software",
     "provider": {
       "@type": "Organization",
-      "name": "TechFlow Solutions"
+      "name": "Soluções Digitais"
     },
     "areaServed": "Brasil",
     "description": "Serviços de desenvolvimento de software, aplicações web e mobile"
@@ -121,7 +129,7 @@ export const SCHEMA_TEMPLATES = {
     "@type": "ContactPage",
     "mainEntity": {
       "@type": "Organization",
-      "name": "TechFlow Solutions",
+      "name": "Soluções Digitais",
       "contactPoint": {
         "@type": "ContactPoint",
         "telephone": "+55-54-99710-9051",
@@ -133,18 +141,18 @@ export const SCHEMA_TEMPLATES = {
   blog: {
     "@context": "https://schema.org",
     "@type": "Blog",
-    "name": "TechFlow Solutions Blog",
+    "name": "Soluções Digitais Blog",
     "description": "Blog técnico sobre desenvolvimento de software e tecnologia",
     "publisher": {
       "@type": "Organization",
-      "name": "TechFlow Solutions"
+      "name": "Soluções Digitais"
     }
   },
 
   organization: {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": "TechFlow Solutions",
+    "name": "Soluções Digitais",
     "url": "https://www.srluissimon.com",
     "logo": "https://www.srluissimon.com/logo.png",
     "description": "Empresa especializada em desenvolvimento de software e soluções tecnológicas",
@@ -152,8 +160,8 @@ export const SCHEMA_TEMPLATES = {
     "address": {
       "@type": "PostalAddress",
       "addressCountry": "BR",
-      "addressRegion": "RS",
-      "addressLocality": "Carazinho"
+      "addressRegion": "PR",
+      "addressLocality": "Foz do Iguaçu"
     },
     "contactPoint": {
       "@type": "ContactPoint",

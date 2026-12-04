@@ -225,7 +225,7 @@ export default function QuoteRequest() {
                       size="sm"
                       leftIcon={<Icon as={FaUser} />}
                       onClick={() => {
-                        const basicMessage = 'Olá! Acabei de enviar uma solicitação de orçamento pelo site da TechFlow Solutions. Gostaria de conversar sobre meu projeto.';
+                        const basicMessage = 'Olá! Acabei de enviar uma solicitação de orçamento pelo site da Soluções Digitais. Gostaria de conversar sobre meu projeto.';
                         window.open(getWhatsAppUrl(basicMessage), '_blank');
                       }}
                     >

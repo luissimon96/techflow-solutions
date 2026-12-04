@@ -1,6 +1,6 @@
 import { Box, Container, SimpleGrid, Text, Link } from '@chakra-ui/react';
-import { FaLinkedin, FaInstagram } from 'react-icons/fa';
-import { Link as RouterLink } from 'react-router-dom';
+import { FaLinkedin, FaInstagram, FaMapMarkerAlt } from 'react-icons/fa';
+import { GOOGLE_MAPS_URL } from '@/lib/location';
 
 export default function Footer() {
   return (
@@ -15,7 +15,7 @@ export default function Footer() {
               color="white"
               textShadow="0 1px 2px rgba(0,0,0,0.3)"
             >
-              TechFlow Solutions
+              Soluções Digitais
             </Text>
             <Text
               color="white"
@@ -50,6 +50,19 @@ export default function Footer() {
             >
               (54) 99710-9051
             </Text>
+            <Link
+              href={GOOGLE_MAPS_URL}
+              isExternal
+              mt={2}
+              display="inline-flex"
+              alignItems="center"
+              gap={2}
+              color="white"
+              _hover={{ color: 'brand.300' }}
+            >
+              <FaMapMarkerAlt />
+              Foz do Iguaçu, Paraná
+            </Link>
           </Box>
 
           <Box>

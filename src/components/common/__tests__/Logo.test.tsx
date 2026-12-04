@@ -5,14 +5,14 @@ describe('Logo Component', () => {
   it('deve renderizar o logo', () => {
     render(<Logo />);
 
-    const logo = screen.getByRole('img', { name: 'TechFlow Solutions' });
+    const logo = screen.getByRole('img', { name: 'Soluções Digitais' });
     expect(logo).toBeInTheDocument();
   });
 
   it('deve renderizar com alt acessivel', () => {
     render(<Logo />);
 
-    const logo = screen.getByRole('img', { name: 'TechFlow Solutions' });
+    const logo = screen.getByRole('img', { name: 'Soluções Digitais' });
     expect(logo).toBeInTheDocument();
   });
 
@@ -25,7 +25,7 @@ describe('Logo Component', () => {
   it('deve aplicar tamanho pequeno corretamente', () => {
     render(<Logo size="sm" />);
 
-    const logo = screen.getByRole('img', { name: 'TechFlow Solutions' });
+    const logo = screen.getByRole('img', { name: 'Soluções Digitais' });
     expect(logo).toBeInTheDocument();
   });
 });

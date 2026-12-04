@@ -34,7 +34,7 @@ import {
 import { Link as RouterLink } from 'react-router-dom';
 
 const companyData = {
-  name: 'TechFlow Solutions',
+  name: 'Soluções Digitais',
   tagline: 'Transformando ideias em soluções tecnológicas inovadoras',
   location: 'Foz do Iguaçu, Paraná - Brasil',
   founded: '2015',
@@ -146,7 +146,7 @@ export default function About() {
               lineHeight="shorter"
               letterSpacing="tight"
             >
-              Sobre a TechFlow Solutions
+              Sobre a Soluções Digitais
             </Heading>
             <Text
               fontSize={{ base: "lg", md: "xl", lg: "2xl" }}
@@ -191,7 +191,7 @@ export default function About() {
                   >
                     <Image
                       src="/logos/favicon.png"
-                      alt="TechFlow Solutions"
+                      alt="Soluções Digitais"
                       loading="eager"
                       width="76"
                       height="76"

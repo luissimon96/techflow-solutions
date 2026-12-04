@@ -79,7 +79,7 @@ const ITServices = () => {
   return (
     <>
       <Helmet>
-        <title>Serviços de TI - TechFlow Solutions</title>
+        <title>Serviços de TI - Soluções Digitais</title>
         <meta
           name="description"
           content="Suporte técnico especializado, segurança digital e infraestrutura em nuvem. Monitoramento 24/7, backup automatizado e resposta imediata."

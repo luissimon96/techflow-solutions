@@ -78,7 +78,7 @@ class WhatsAppService {
    * Creates a contact message template
    */
   private createContactMessage(data: WhatsAppContact): string {
-    let message = `🏢 *TechFlow Solutions - Novo Contato*\n\n`;
+    let message = `🏢 *Soluções Digitais - Novo Contato*\n\n`;
     message += `👤 *Nome:* ${data.name}\n`;
     message += `📧 *Email:* ${data.email}\n`;
     
@@ -108,7 +108,7 @@ class WhatsAppService {
    * Creates a quote request message template
    */
   private createQuoteMessage(data: WhatsAppQuote): string {
-    let message = `💼 *TechFlow Solutions - Solicitação de Orçamento*\n\n`;
+    let message = `💼 *Soluções Digitais - Solicitação de Orçamento*\n\n`;
     
     // Client Information
     message += `👤 *DADOS DO CLIENTE*\n`;
@@ -180,7 +180,7 @@ class WhatsAppService {
    * Creates a generic message template
    */
   private createGenericMessage(title: string, data: Record<string, any>): string {
-    let message = `🏢 *TechFlow Solutions - ${title}*\n\n`;
+    let message = `🏢 *Soluções Digitais - ${title}*\n\n`;
     
     Object.entries(data).forEach(([key, value]) => {
       if (value !== null && value !== undefined && value !== '') {

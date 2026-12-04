@@ -56,7 +56,7 @@ describe('whatsapp helpers', () => {
 
     expect(target).toBe('_blank');
     expect(url).toContain('https://wa.me/5511999999999?text=');
-    expect(decoded).toContain('TechFlow Solutions - Novo Contato');
+    expect(decoded).toContain('Soluções Digitais - Novo Contato');
     expect(decoded).toContain('Luis Simon');
     expect(decoded).toContain('luis@example.com');
     expect(decoded).toContain('Novo projeto');

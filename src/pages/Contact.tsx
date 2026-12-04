@@ -24,11 +24,13 @@ import {
   CardBody,
   useColorModeValue,
   HStack,
+  Link,
 } from '@chakra-ui/react';
 import { motion } from 'framer-motion';
 import { FaEnvelope, FaPhone, FaMapMarkerAlt, FaCheckCircle, FaWhatsapp } from 'react-icons/fa';
 import { contactFormSchema, validateAndSanitize } from '@/lib/validation';
 import { getWhatsAppUrl, sendWhatsAppContact } from '@/lib/whatsapp';
+import { GOOGLE_MAPS_URL } from '@/lib/location';
 
 const MotionBox = motion(Box);
 
@@ -133,7 +135,7 @@ export default function Contact() {
   };
 
   const openWhatsApp = () => {
-    const message = 'Olá! Gostaria de saber mais sobre os serviços da TechFlow Solutions.';
+    const message = 'Olá! Gostaria de saber mais sobre os serviços da Soluções Digitais.';
     window.open(getWhatsAppUrl(message), '_blank');
   };
 
@@ -495,9 +497,15 @@ export default function Contact() {
                           <Text fontSize="sm" color={textColor} fontWeight="medium">
                             Localização
                           </Text>
-                          <Text fontWeight="semibold">
+                          <Link
+                            href={GOOGLE_MAPS_URL}
+                            isExternal
+                            fontWeight="semibold"
+                            color="brand.600"
+                            _hover={{ textDecoration: 'underline' }}
+                          >
                             Foz do Iguaçu, Paraná - Brasil
-                          </Text>
+                          </Link>
                         </VStack>
                       </HStack>
                     </VStack>
