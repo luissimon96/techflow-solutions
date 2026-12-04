@@ -35,10 +35,10 @@ import { Link as RouterLink } from 'react-router-dom';
 
 const companyData = {
   name: 'Soluções Digitais',
-  tagline: 'Transformando ideias em soluções tecnológicas inovadoras',
+  tagline: 'Conecte sua marca a quem realmente quer comprar',
   location: 'Foz do Iguaçu, Paraná - Brasil',
-  founded: '2015',
-  description: 'Especializada em oferecer serviços tecnológicos de alto padrão para pequenas e grandes empresas. Com uma equipe dedicada de profissionais, transformamos desafios digitais em oportunidades de crescimento.',
+  founded: '2023',
+  description: 'A Soluções Digitais transforma a presença online de empresas em Foz do Iguaçu e região através da tecnologia. Nosso grande diferencial é a otimização estratégica do Google Empresas, aplicando técnicas avançadas para aumentar a visibilidade, atrair novos clientes e impulsionar o faturamento.',
   stats: {
     clients: '150+',
     projects: '250+',
@@ -114,11 +114,11 @@ const serviceCategories = [
 const missionVision = [
   {
     title: 'Nossa Missão',
-    content: 'Empoderar empresas de todos os tamanhos com soluções tecnológicas inovadoras, confiáveis e personalizadas que impulsionam crescimento digital e transformação empresarial.'
+    content: 'Transformar a presença digital de empresas em Foz do Iguaçu e região, conectando marcas a clientes que já estão buscando seus produtos e serviços.'
   },
   {
     title: 'Nossa Visão',
-    content: 'Ser a principal parceira de tecnologia para empresas na região, reconhecida pela excelência, inovação e comprometimento com o sucesso de nossos clientes.'
+    content: 'Ser referência em presença digital e otimização estratégica do Google Empresas, ajudando negócios locais a serem encontrados, escolhidos e crescerem todos os dias.'
   }
 ];
 

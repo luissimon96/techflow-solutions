@@ -223,7 +223,7 @@ export default function Home() {
                 textShadow="0 2px 4px rgba(0,0,0,0.1)"
                 letterSpacing="tight"
               >
-                Desenvolva o Futuro do Seu Negócio com Soluções Sob Medida
+                Transforme sua presença digital em novos clientes
               </Heading>
             </motion.div>
 
@@ -240,8 +240,9 @@ export default function Home() {
                 lineHeight="tall"
                 fontWeight="medium"
               >
-                Impulsionamos empresas através de tecnologia de ponta, entregando soluções que
-                transformam processos, aumentam a eficiência e aceleram o crescimento do seu negócio.
+                A Soluções Digitais transforma a presença online de empresas em Foz do Iguaçu e região
+                com tecnologia, otimização estratégica do Google Empresas e soluções digitais completas
+                que conectam sua marca a quem realmente quer comprar.
               </Text>
             </motion.div>
 

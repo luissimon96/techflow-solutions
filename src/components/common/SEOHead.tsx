@@ -14,8 +14,8 @@ interface SEOHeadProps {
 
 const DEFAULT_SEO = {
   title: 'Soluções Digitais - Desenvolvimento de Software',
-  description: 'Transformamos ideias em soluções tecnológicas inovadoras. Desenvolvimento de software, aplicações web e mobile de alta qualidade.',
-  keywords: 'desenvolvimento software, aplicações web, mobile, soluções tecnológicas, programação, React, Node.js',
+  description: 'Soluções digitais e otimização do Google Empresas em Foz do Iguaçu para aumentar a visibilidade do seu negócio e atrair novos clientes todos os dias.',
+  keywords: 'Soluções Digitais, Google Empresas, SEO local, Foz do Iguaçu, presença digital, desenvolvimento de software',
   image: 'https://www.srluissimon.com/og-image.jpg',
   url: 'https://www.srluissimon.com',
   type: 'website',
@@ -86,7 +86,7 @@ export const SCHEMA_TEMPLATES = {
     "name": "Soluções Digitais",
     "url": "https://www.srluissimon.com",
     "logo": "https://www.srluissimon.com/logos/logo.png",
-    "description": "Empresa especializada em desenvolvimento de software e soluções tecnológicas",
+    "description": "Soluções digitais e otimização estratégica do Google Empresas para empresas em Foz do Iguaçu e região",
     "foundingDate": "2023",
     "contactPoint": {
       "@type": "ContactPoint",
@@ -155,7 +155,7 @@ export const SCHEMA_TEMPLATES = {
     "name": "Soluções Digitais",
     "url": "https://www.srluissimon.com",
     "logo": "https://www.srluissimon.com/logo.png",
-    "description": "Empresa especializada em desenvolvimento de software e soluções tecnológicas",
+    "description": "Soluções digitais e otimização estratégica do Google Empresas para empresas em Foz do Iguaçu e região",
     "foundingDate": "2023",
     "address": {
       "@type": "PostalAddress",
