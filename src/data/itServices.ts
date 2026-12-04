@@ -30,7 +30,6 @@ export interface ITPackageFeature {
 export interface ITPackage {
   id: string;
   name: string;
-  price: number;
   billing: 'monthly' | 'annual';
   features: ITPackageFeature[];
   limitations?: string[];
@@ -73,7 +72,6 @@ const individualPackages: ITPackage[] = [
   {
     id: 'essencial-pf',
     name: 'Essencial',
-    price: 89,
     billing: 'monthly',
     targetUsers: 2,
     sla: '95%',
@@ -96,7 +94,6 @@ const individualPackages: ITPackage[] = [
   {
     id: 'completo-pf',
     name: 'Completo',
-    price: 149,
     billing: 'monthly',
     targetUsers: 5,
     sla: '97%',
@@ -120,7 +117,6 @@ const individualPackages: ITPackage[] = [
   {
     id: 'premium-pf',
     name: 'Premium',
-    price: 239,
     billing: 'monthly',
     targetUsers: 'unlimited',
     sla: '99%',
@@ -149,7 +145,6 @@ const businessPackages: ITPackage[] = [
   {
     id: 'startup-pj',
     name: 'Startup',
-    price: 599,
     billing: 'monthly',
     targetUsers: 10,
     sla: '99.5%',
@@ -173,7 +168,6 @@ const businessPackages: ITPackage[] = [
   {
     id: 'business-pj',
     name: 'Business',
-    price: 1299,
     billing: 'monthly',
     targetUsers: 50,
     sla: '99.5%',
@@ -198,7 +192,6 @@ const businessPackages: ITPackage[] = [
   {
     id: 'enterprise-pj',
     name: 'Enterprise',
-    price: 2999,
     billing: 'monthly',
     targetUsers: 'unlimited',
     sla: '99.9%',

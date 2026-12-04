@@ -26,7 +26,7 @@ import {
   AlertTitle,
   AlertDescription,
 } from '@chakra-ui/react';
-import { FaLaptopCode, FaUser, FaDollarSign } from 'react-icons/fa';
+import { FaLaptopCode, FaUser } from 'react-icons/fa';
 import { quoteRequestSchema, validateAndSanitize } from '@/lib/validation';
 import { getWhatsAppUrl, sendWhatsAppQuote } from '@/lib/whatsapp';
 
@@ -114,12 +114,12 @@ export default function QuoteRequest() {
   ];
 
   const budgetRanges = [
-    'R$ 5.000 - R$ 15.000',
-    'R$ 15.000 - R$ 30.000', 
-    'R$ 30.000 - R$ 50.000',
-    'R$ 50.000 - R$ 100.000',
-    'Acima de R$ 100.000',
-    'A definir'
+    'Projeto de pequeno porte',
+    'Projeto de médio porte',
+    'Projeto de grande porte',
+    'Orçamento já disponível',
+    'A definir',
+    'Preciso de orientação'
   ];
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
@@ -358,12 +358,12 @@ export default function QuoteRequest() {
                         </FormControl>
 
                         <FormControl>
-                          <FormLabel>Faixa de Orçamento</FormLabel>
+                          <FormLabel>Porte do Projeto</FormLabel>
                           <Select
                             name="budget"
                             value={formData.budget}
                             onChange={handleChange}
-                            placeholder="Selecione a faixa"
+                            placeholder="Selecione o porte"
                             disabled={isSubmitting}
                           >
                             {budgetRanges.map(range => (

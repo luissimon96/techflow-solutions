@@ -48,7 +48,7 @@ describe('validation helpers', () => {
       projectCategory: 'institucional',
       technologies: ['React', 'TypeScript'],
       timeline: '30 dias',
-      budget: 'R$ 20k - R$ 40k',
+      budget: 'Projeto de médio porte',
       features: ['Dashboard'],
       integrations: ['WhatsApp'],
       platforms: ['web'],

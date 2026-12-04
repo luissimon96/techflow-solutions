@@ -30,7 +30,7 @@ import { motion } from 'framer-motion';
 import { FaEnvelope, FaPhone, FaMapMarkerAlt, FaCheckCircle, FaWhatsapp } from 'react-icons/fa';
 import { contactFormSchema, validateAndSanitize } from '@/lib/validation';
 import { getWhatsAppUrl, sendWhatsAppContact } from '@/lib/whatsapp';
-import { GOOGLE_MAPS_URL } from '@/lib/location';
+import { GOOGLE_MAPS_EMBED_URL, GOOGLE_MAPS_URL } from '@/lib/location';
 
 const MotionBox = motion(Box);
 
@@ -533,6 +533,29 @@ export default function Contact() {
               </VStack>
             </MotionBox>
           </SimpleGrid>
+          <Box as="section" width="100%" aria-labelledby="contact-map-title">
+            <Heading id="contact-map-title" as="h2" size="lg" mb={4}>
+              Encontre-nos no Google Maps
+            </Heading>
+            <Box
+              overflow="hidden"
+              borderRadius="xl"
+              border="1px solid"
+              borderColor={borderColor}
+              boxShadow="lg"
+            >
+              <iframe
+                title="Mapa da Soluções Digitais no Google Maps"
+                src={GOOGLE_MAPS_EMBED_URL}
+                width="100%"
+                height="450"
+                style={{ border: 0, display: 'block' }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="strict-origin-when-cross-origin"
+              />
+            </Box>
+          </Box>
         </VStack>
       </Container>
     </Box>

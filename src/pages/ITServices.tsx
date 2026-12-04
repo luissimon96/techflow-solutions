@@ -295,23 +295,9 @@ const ITServices = () => {
                           ))}
                         </VStack>
 
-                        <Box w="full" pt={2}>
-                          <HStack justify="space-between" align="baseline">
-                            <Text fontSize="sm" fontWeight="semibold" color={textColor}>
-                              A partir de
-                            </Text>
-                            <VStack spacing={0} align="end">
-                              <HStack align="baseline">
-                                <Text fontSize="2xl" fontWeight="bold" color="brand.600">
-                                  R$ {Math.min(...service.packages.map(p => p.price))}
-                                </Text>
-                                <Text fontSize="sm" color={textColor}>
-                                  /mês
-                                </Text>
-                              </HStack>
-                            </VStack>
-                          </HStack>
-                        </Box>
+                        <Badge colorScheme="brand" variant="subtle" fontSize="xs">
+                          Orçamento personalizado
+                        </Badge>
 
                         <Button
                           onClick={() => handleQuoteRequest(service)}
@@ -386,14 +372,9 @@ const ITServices = () => {
                           {service.description.substring(0, 100)}...
                         </Text>
 
-                        <HStack justify="space-between" w="full">
-                          <Text fontSize="xs" color={textColor}>
-                            A partir de
-                          </Text>
-                          <Text fontSize="md" fontWeight="bold" color="brand.600">
-                            R$ {Math.min(...service.packages.map(p => p.price))}
-                          </Text>
-                        </HStack>
+                        <Badge colorScheme="brand" variant="subtle" fontSize="xs">
+                          Orçamento personalizado
+                        </Badge>
 
                         <Button
                           onClick={() => handleQuoteRequest(service)}
@@ -468,14 +449,9 @@ const ITServices = () => {
                           <Heading size="md" color="gray.800">
                             {pkg.name}
                           </Heading>
-                          <HStack align="baseline">
-                            <Text fontSize="3xl" fontWeight="bold" color="brand.600">
-                              R$ {pkg.price}
-                            </Text>
-                            <Text fontSize="md" color={textColor}>
-                              /mês
-                            </Text>
-                          </HStack>
+                          <Badge colorScheme="brand" variant="subtle" fontSize="xs">
+                            Orçamento personalizado
+                          </Badge>
                         </VStack>
 
                         <VStack spacing={2} align="start">
@@ -570,14 +546,9 @@ const ITServices = () => {
                           <Heading size="md" color="gray.800">
                             {pkg.name}
                           </Heading>
-                          <HStack align="baseline">
-                            <Text fontSize="3xl" fontWeight="bold" color="brand.600">
-                              R$ {pkg.price}
-                            </Text>
-                            <Text fontSize="md" color={textColor}>
-                              /mês
-                            </Text>
-                          </HStack>
+                          <Badge colorScheme="brand" variant="subtle" fontSize="xs">
+                            Orçamento personalizado
+                          </Badge>
                           <Badge colorScheme="purple" variant="subtle" fontSize="xs">
                             {typeof pkg.targetUsers === 'number' ?
                               `Até ${pkg.targetUsers} usuários` :

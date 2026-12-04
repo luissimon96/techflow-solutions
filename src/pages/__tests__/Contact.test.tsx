@@ -47,6 +47,23 @@ describe('Contact Page', () => {
     expect(heading).toBeInTheDocument();
   });
 
+  it('deve direcionar para o perfil da empresa no Maps e exibir o mapa incorporado', () => {
+    render(
+      <TestWrapper>
+        <Contact />
+      </TestWrapper>
+    );
+
+    expect(screen.getByRole('link', { name: 'Foz do Iguaçu, Paraná - Brasil' })).toHaveAttribute(
+      'href',
+      'https://maps.app.goo.gl/3NsHdPABDJURc1iC8',
+    );
+    expect(screen.getByTitle('Mapa da Soluções Digitais no Google Maps')).toHaveAttribute(
+      'src',
+      expect.stringContaining('https://www.google.com/maps/embed?pb='),
+    );
+  });
+
   it('deve exibir erros de validacao quando formulario vazio for enviado', async () => {
     const user = userEvent.setup();
 

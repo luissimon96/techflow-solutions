@@ -76,7 +76,7 @@ describe('whatsapp helpers', () => {
       projectCategory: 'b2b',
       technologies: ['React', 'TypeScript'],
       timeline: '60 dias',
-      budget: 'R$ 30k - R$ 50k',
+      budget: 'Projeto de médio porte',
       features: ['Dashboard'],
       integrations: ['WhatsApp'],
       platforms: ['web'],

@@ -62,7 +62,7 @@ describe('QuoteRequest Page', () => {
       projectName: 'Portal B2B',
       projectType: 'Desenvolvimento Web',
       timeline: '1-2 meses',
-      budget: 'R$ 30.000 - R$ 50.000',
+      budget: 'Projeto de médio porte',
       projectDescription: 'Projeto predefinido para acelerar atendimento.',
       mainGoals: 'Aumentar conversion rate.',
     });
@@ -76,7 +76,7 @@ describe('QuoteRequest Page', () => {
     expect(await screen.findByDisplayValue('Portal B2B')).toBeInTheDocument();
     expect(screen.getByDisplayValue('Desenvolvimento Web')).toBeInTheDocument();
     expect(screen.getByDisplayValue('1-2 meses')).toBeInTheDocument();
-    expect(screen.getByDisplayValue('R$ 30.000 - R$ 50.000')).toBeInTheDocument();
+    expect(screen.getByDisplayValue('Projeto de médio porte')).toBeInTheDocument();
   });
 
   it('mostra erro e nao envia quando dados obrigatorios estao invalidos', async () => {
@@ -93,7 +93,7 @@ describe('QuoteRequest Page', () => {
     await user.type(screen.getByRole('textbox', { name: /nome do projeto/i }), 'AB');
     await user.selectOptions(screen.getByRole('combobox', { name: /tipo de projeto/i }), 'Desenvolvimento Web');
     await user.selectOptions(screen.getByRole('combobox', { name: /prazo desejado/i }), '1-2 meses');
-    await user.selectOptions(screen.getByRole('combobox', { name: /faixa de orçamento/i }), 'R$ 30.000 - R$ 50.000');
+    await user.selectOptions(screen.getByRole('combobox', { name: /porte do projeto/i }), 'Projeto de médio porte');
     await user.type(screen.getByRole('textbox', { name: /descrição do projeto/i }), 'curta');
     await user.click(screen.getByRole('checkbox', { name: /concordo com o tratamento/i }));
 
@@ -125,7 +125,7 @@ describe('QuoteRequest Page', () => {
     await user.type(screen.getByRole('textbox', { name: /nome do projeto/i }), 'Plataforma Comercial');
     await user.selectOptions(screen.getByRole('combobox', { name: /tipo de projeto/i }), 'Desenvolvimento Web');
     await user.selectOptions(screen.getByRole('combobox', { name: /prazo desejado/i }), '1-2 meses');
-    await user.selectOptions(screen.getByRole('combobox', { name: /faixa de orçamento/i }), 'R$ 30.000 - R$ 50.000');
+    await user.selectOptions(screen.getByRole('combobox', { name: /porte do projeto/i }), 'Projeto de médio porte');
     await user.type(
       screen.getByRole('textbox', { name: /descrição do projeto/i }),
       'Precisamos de um produto com area administrativa e acompanhamento de leads.'
